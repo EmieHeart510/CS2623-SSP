@@ -18,7 +18,7 @@
             <li><a href="../../Week%204/SSP07/index.php">SSP07</a></li>
             <li><a href="../../Week%205/SSP08/index.php">SSP08</a></li>
             <li><a href="../../Week%205/SSP09/index.php">SSP09</a></li>
-            <!-- Will add SSP03 through SSP12 as we progress through the course -->
+            <li><a href="../../Week%207/SSP10/index.php">SSP10</a></li>
         </ul>
     </nav>
 <?php

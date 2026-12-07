@@ -25,9 +25,7 @@
         <a href="../../Week%204/SSP07/index.php">SSP07</a>
         <a href="../../Week%205/SSP08/index.php">SSP08</a>
         <a href="../../Week%205/SSP09/index.php">SSP09</a>
-        <a href="../SSP10/SSP10.php">SSP10</a>
-        <a href="../SSP11/SSP11.php">SSP11</a>
-        <a href="../SSP12/SSP12.php">SSP12</a>
+        <a href="../../Week%207/SSP10/index.php">SSP10</a>
     </nav>
         <main>
 

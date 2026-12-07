@@ -216,13 +216,13 @@ $game_output = substr(
 
 <?php
 require_once __DIR__ . "/../../Week 1/SSP02/PHP/include_header.php";
-require_once __DIR__ . "/../../Week 5/SSP09/Nav/include_topNav.php";
+require_once __DIR__ . "/Nav/include_topNav.php";
 ?>
 
 <div id="wrapper">
 
     <?php
-    require_once __DIR__ . "/../../Week 5/SSP09/Nav/include_leftNav.php";
+    require_once __DIR__ . "/Nav/include_leftNav.php";
     ?>
 
     <main>
