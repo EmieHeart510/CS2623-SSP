@@ -1,0 +1,99 @@
+/*
+    ErrorHandlingStyles.css
+    CS2623 - Server-Side Programming
+    Week 7 - SSP10
+    Exercise 20-01: Error Handling & Exceptions
+
+    Color Reference:
+    Background:     #E8EDF2
+    Heading:        #2C3E50
+    Content:        #FFFFFF
+    Accent:         #435B70
+
+    Typography:
+    Font Family:    Verdana, sans-serif
+*/
+
+body {
+    font-family: Verdana, sans-serif;
+}
+
+main {
+    color: #2C3E50;
+}
+
+main h1,
+main h2 {
+    color: #2C3E50;
+}
+
+/*Results and Status Messages*/
+.success-message {
+    background-color: #E8EDF2;
+    border: 1px solid #435B70;
+    border-radius: 6px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.error-message {
+    background-color: #FFFFFF;
+    border: 1px solid #435B70;
+    border-radius: 6px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+/*Results Table*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background-color: #FFFFFF;
+}
+
+th,
+td {
+    border: 1px solid #435B70;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #E8EDF2;
+    color: #2C3E50;
+}
+
+/* Results Wrapper */
+.results-wrapper {
+    width: 80%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 1.5em;
+    background-color: #FFFFFF;
+    border: 1px solid #435B70;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.results-wrapper h2 {
+    color: #2C3E50;
+    border-bottom: 1px solid #E8EDF2;
+    padding-bottom: 8px;
+}
+
+.results-wrapper p {
+    line-height: 1.6;
+}
+
+.results-wrapper p.database-error {
+    font-size: 20px;
+    color: red !important;
+    font-weight: bold;
+}
+
+.results-wrapper p.database-success {
+    font-size: 20px;
+    color: green !important;
+    font-weight: bold;
+}

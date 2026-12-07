@@ -1,0 +1,140 @@
+/* ============================================================
+   CS2623 SSP10 - RegexStyles.css
+   Author: Taylor, Ashley
+
+   Reference Table
+   Colors:
+       Form Background: #E8EDF2 (Light Blue-Gray)
+       Form Text: #2C3E50 (Dark Blue)
+       Form Border: #2C3E50 (Dark Blue)
+       Input Background: #FFFFFF (White)
+       Input Text: #2C3E50 (Dark Blue)
+       Input Border: #2C3E50 (Dark Blue)
+       Button Background: #2C3E50 (Dark Blue)
+       Button Text: #FFFFFF (White)
+       Button Hover: #435B70 (Blue-Gray)
+
+   Typography:
+       Form: 1em Verdana (Sans-Serif)
+       Button: Bold 1em Verdana (Sans-Serif)
+   ============================================================ */
+
+/* Validation Form */
+form {
+    width: 80%;
+    max-width: 650px;
+    margin: 1.5em auto;
+    padding: 1.5em;
+    background-color: #E8EDF2;
+    border: 2px solid #2C3E50;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: "Verdana", sans-serif;
+    color: #2C3E50;
+}
+
+/* Form Labels */
+form label {
+    display: block;
+    margin-bottom: 0.75em;
+    font-size: 1em;
+}
+
+/* Form Inputs */
+form input[type="text"] {
+    display: block;
+    width: 100%;
+    margin-top: 0.5em;
+    padding: 0.65em;
+    border: 1px solid #2C3E50;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #2C3E50;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+/* Input Focus */
+form input:focus {
+    outline: 2px solid #2C3E50;
+    outline-offset: 2px;
+}
+
+/* Form Button */
+form button {
+    display: block;
+    width: auto;
+    margin: 1.25em auto 0;
+    padding: 0.65em 1.25em;
+    border: 2px solid #2C3E50;
+    border-radius: 5px;
+    background-color: #2C3E50;
+    color: #FFFFFF;
+    font: bold 1em "Verdana", sans-serif;
+    cursor: pointer;
+}
+
+/* Button Hover */
+form button:hover {
+    background-color: #435B70;
+}
+
+
+/* Validation Error Messages */
+.error {
+    width: 80%;
+    max-width: 650px;
+    margin: 1.5em auto;
+    padding: 1em;
+    background-color: #F8E5E5;
+    border: 2px solid #AD4545;
+    border-radius: 8px;
+    color: #7A2525;
+    font-family: "Verdana", sans-serif;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Error Heading */
+.error h3 {
+    margin-top: 0;
+}
+
+/* Error Paragraphs */
+.error p {
+    margin: 0.5em 0;
+}
+
+/* Successful Validation Message */
+.validation-success {
+    width: 80%;
+    max-width: 650px;
+    margin: 1.5em auto;
+    color: #2C3E50;
+    text-align: center;
+}
+
+/* Validation Results Table */
+.validation-results {
+    width: 80%;
+    max-width: 650px;
+    margin: 1.5em auto;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    color: #2C3E50;
+    font-family: "Verdana", sans-serif;
+}
+
+/* Table Headers and Cells */
+.validation-results th,
+.validation-results td {
+    padding: 0.75em;
+    border: 1px solid #2C3E50;
+    text-align: center;
+}
+
+/* Table Header */
+.validation-results th {
+    background-color: #2C3E50;
+    color: #FFFFFF;
+}
